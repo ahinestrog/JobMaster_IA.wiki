@@ -2,7 +2,7 @@
 ### **Liked:**
 ### **Learned:**
 ### **Lacked:**
-### **Longed For: 
+### **Longed For:**
 
 
 ## Trabajado durante el sprint-01
