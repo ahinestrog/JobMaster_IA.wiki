@@ -9,14 +9,14 @@ Welcome to the JobMaster_IA wiki!
  
 ## 1. Weekly meetings
  
-   1. [Weekly 1]()
-   2. [Weekly 2]()
-   3. [Weekly 3]()
-   4. [Weekly 4]()
-   5. [Weekly 5]()
-   6. [Weekly 6]()
-   7. [Weekly 7]()
-   8. [Weekly 8]()
+   1. [Weekly 1: 26-08-2024](#)
+   2. [Weekly 2: 02-09-2024](#)
+   3. [Weekly 3: 09-09-2024](#)
+   4. [Weekly 4: 16-09-2024](#)
+   5. [Weekly 5: 23-09-2024](#)
+   6. [Weekly 6](#)
+   7. [Weekly 7](#)
+   8. [Weekly 8](#)
    9. [Weekly 9](#)
    10. [Weekly 10](#)
    11. [Weekly 11](#)
