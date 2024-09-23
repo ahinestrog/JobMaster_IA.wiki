@@ -29,12 +29,8 @@ Welcome to the JobMaster_IA wiki!
  
 ## 2. Retrospective
  
-   1. [Retrospective sprint-01](#)
-   2. [Retrospective sprint-02]()
+   1. [Retrospective sprint-01](Retrospective_1)
+   2. [Retrospective sprint-02](#)
    3. [Retrospective sprint-03](#)
    4. [Retrospective sprint-04](#)
-
-## 3. Activities
-
-   1. []()
 
