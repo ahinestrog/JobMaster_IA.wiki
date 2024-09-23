@@ -1,4 +1,8 @@
-## Técnica utilizada: 4 L´s
+## Técnica utilizada: 4 L´s (Liked, Learned, Lacked, Longed For)
+### **Liked:**
+### **Learned:**
+### **Lacked:**
+### **Longed For: 
 
 
 ## Trabajado durante el sprint-01
