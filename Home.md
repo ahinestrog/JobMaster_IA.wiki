@@ -11,11 +11,11 @@ Welcome to the JobMaster_IA wiki!
  
 ## 1. Weekly meetings
  
-   1. [Weekly 1 Sprint-02: 26-08-2024](#)
-   2. [Weekly 2 Sprint-02: 02-09-2024](#)
-   3. [Weekly 3 Sprint-02: 09-09-2024](#)
-   4. [Weekly 4 Sprint-02: 16-09-2024](#)
-   5. [Weekly 5 Sprint-02: 23-09-2024](#)
+   1. [Weekly 1 Sprint-02: 26-08-2024](Weekly_01)
+   2. [Weekly 2 Sprint-02: 02-09-2024](Weekly_02)
+   3. [Weekly 3 Sprint-02: 09-09-2024](Weekly_03)
+   4. [Weekly 4 Sprint-02: 16-09-2024](Weekly_04)
+   5. [Weekly 5 Sprint-02: 23-09-2024](Weekly_05)
    6. [Weekly 6](#)
    7. [Weekly 7](#)
    8. [Weekly 8](#)
