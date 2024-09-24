@@ -12,13 +12,20 @@ El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las histo
 - **Herramienta utilizada**: [Backlog del proyecto](https://github.com/users/ahinestrog/projects/7/views/1)
 
 ## Resumen de Estimaciones
+Los siguientes requisitos basados en las historias de usuario son los que se trabajarán durante todo el sprint
 
 | Historia de Usuario               | Estimación Inicial (Puntos) | Estimación Final (Puntos) | Discusión/Revisión                          |
 |-----------------------------------|-----------------------------|---------------------------|---------------------------------------------|
-| US01 - Registro de Usuarios       | 5                           | 8                         | Complejidad del flujo de validación.        |
-| US02 - Inicio de Sesión           | 3                           | 5                         | Dudas sobre integración con API externa.    |
-| US03 - Búsqueda de Restaurantes   | 8                           | 8                         | Acordado sin cambios.                       |
-| US04 - Marcado de Favoritos       | 2                           | 3                         | Revisión de funcionalidad adicional.        |
+| FR02 - ChatBot de comunicación    | 5                           | 8                         | Complejidad del flujo de validación.        |
+| FR03 - Modificar plantilla        | 3                           | 5                         | Dudas sobre integración con API externa.    |
+| FR05 - Dar datos para hoja de vida| 8                           | 8                         | Acordado sin cambios.                       |
+| FR06 - Hoja de vida (Prompt)      | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| FR08 - Botón de reporte           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| FR13 - Iniciar sesión             | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| FR08 - Interfaz intuitiva y estética           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| FR08 - Botón de reporte           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+
+
 
 ## Reflexiones
 Durante la sesión se discutió que algunas historias de usuario no estaban claramente definidas, lo que generó discrepancias en la estimación. Se decidió revisar y detallar más estas historias para el próximo sprint.
