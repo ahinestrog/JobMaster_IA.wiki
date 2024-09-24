@@ -1,11 +1,11 @@
 ### 1. ¿Qué trabajo completaste la semana pasada?
 
-La semana pasada, el equipo de trabajo, realizó una sesión de "brainstorming" para hallar posibles ideas de proyectos y de esa forma poder seleccionar el proyecto a realizar. Además, definimos algunos de los requisitos generales que debería tener el proyecto.
+En esta semana se realizaron varias cosas y se tomaron algunas decisiones sobre como íbamos a afrontar el proyecto. Primero que todo se decidió que el framework a utilizar sería Django por la facilidad que este nos otorga de la integración con diferentes frameworks y lenguajes, además, creamos el proyecto y analizamos que se quería tener o cual sería la lógica, aspecto que discutimos todo el grupo. Luego, se le hizo el push al repositorio de GitHub. 
 
 ### 2. ¿Te enfrentaste a algún problema?
 
-Sí, nos enfrentamos al problema de decidir cuál de todas las ideas íbamos a elegir. Para resolverlo, realizamos un análisis de pros y contras de cada idea de proyecto, y conjunta con el soporte del profe pudimos definir una que cumpliera con las exigencias del curso y sobre todo del proyecto.
+Sí, nos enfrentamos al problema de decidir cuál de todas las estrategias que teníamos sería la que íbamos a utilizar durante el proyecto. Además, a la hora de montar el proyecto en Django este nos presentó varios problemas por un tema de que no se nos estaba creando correctamente, pero fue algo que se pudo solucionar. 
 
 ### 3. ¿Qué has planeado para esta semana?
 
-Esta semana, hemos planeado concluir la investigación acerca los posibles requisitos generales que podríamos tener que pueda y deba tener nuestro proyecto y documentarlos en el backlog de nuestro repositorio en GitHub.
+Para la próxima semana se planean hacer varias cosas, lo primero, sería hacer las asignaciones de las tareas a cada uno de los integrantes del equipo, y en ese orden de ideas empezar a indagar con respecto que vamos a necesitar para dicha implementación
