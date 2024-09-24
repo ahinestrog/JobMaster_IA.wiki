@@ -16,8 +16,8 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 
 | Historia de Usuario               | Estimación Inicial (Puntos) | Estimación Final (Puntos) | Discusión/Revisión                          |
 |-----------------------------------|-----------------------------|---------------------------|---------------------------------------------|
-| FR02 - ChatBot de comunicación    | 5                           | 8                         | Complejidad del flujo de validación.        |
-| FR03 - Modificar plantilla        | 3                           | 5                         | Dudas sobre integración con API externa.    |
+| FR02 - Seleccionar y modificar plantilla    | 5                           | 8                         | Complejidad del flujo de validación.        |
+| FR03 - ChatBot de comunicación        | 3                           | 5                         | Dudas sobre integración con API externa.    |
 | FR05 - Dar datos para hoja de vida| 8                           | 8                         | Acordado sin cambios.                       |
 | FR06 - Desde un prompt que te arroje una hoja de vida     | 2                           | 2                         | Revisión de funcionalidad adicional.        |
 | FR08 - Botón de reporte           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
