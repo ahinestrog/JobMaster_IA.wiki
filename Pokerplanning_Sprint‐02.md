@@ -16,14 +16,14 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 
 | Historia de Usuario               | Estimación Inicial (Puntos) | Estimación Final (Puntos) | Discusión/Revisión                          |
 |-----------------------------------|-----------------------------|---------------------------|---------------------------------------------|
-| FR02 - Seleccionar y modificar plantilla    | 5                           | 8                         | Complejidad del flujo de validación.        |
-| FR03 - ChatBot de comunicación        | 3                           | 5                         | Dudas sobre integración con API externa.    |
-| FR05 - Dar datos para hoja de vida| 8                           | 8                         | Acordado sin cambios.                       |
-| FR06 - Desde un prompt que te arroje una hoja de vida     | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| FR08 - Botón de reporte           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| FR13 - Iniciar sesión             | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| NF03 - Interfaz intuitiva y estética           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| NF02 - Imágenes generadas de buena calidad           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| FR02 - Seleccionar y modificar plantilla    | 5                           | 8                         | Dudas sobre integración con API externa que genere documentos        |
+| FR03 - ChatBot de comunicación        | 3                           | 3                         | Integración sencilla con openai desde una apikey    |
+| FR05 - Dar datos para hoja de vida| 8                           | 4                         | Prompt desde el home más sencillo con los formularios de Django|
+| FR06 - Desde un prompt que te arroje una hoja de vida     | 5                           | 9                         | Duda sobre como generar documentos descargables en .docs que el usuario pueda editar        |
+| FR08 - Botón de reporte           | 2                           | 1                         | Implementación muy sencilla desde django directamente en el home, y con pequeño input para indicar el error        |
+| FR13 - Iniciar sesión             | 7                           | 3                         | Django nos provee sus propias funciones para el login, signup y logout, y que el mismo se encarga de guardar y hacer las autenticaciones de usuarios desde SQLite.        |
+| NF03 - Interfaz intuitiva y estética           | 5                           | 3                         | Con la integración que nos provee Django con otros frameworks como Bootstrap y lenguajes como CSS, hacer interfaces visuales es más simple        |
+| NF02 - Imágenes generadas de buena calidad           | 8                           | 5                         | La integración de las librerías de openai con una api key permite hacer generación de imágenes con Dall-e de forma sencilla, aunque el proceso es lento        |
 
 
 
