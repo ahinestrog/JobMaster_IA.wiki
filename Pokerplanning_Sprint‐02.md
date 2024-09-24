@@ -1,7 +1,7 @@
 # Poker Planning - Sprint 02
 
 ## Objetivo
-El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las historias de usuario para el sprint 02. De esta forma en el equipo nos ayudo a estimar de mejor forma el esfuerzo y el tiempo para completar la cada tarea, y para la asignación de las mismas. 
+El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las historias de usuario para el sprint 02. De esta forma en el equipo nos ayudo a estimar de mejor forma el esfuerzo y el tiempo para completar cada tarea, y para la asignación de las mismas. 
 
 ## Detalles de la Sesión
 - **Fecha**: 31-08-2024
