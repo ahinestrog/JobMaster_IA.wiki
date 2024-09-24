@@ -34,3 +34,6 @@ Welcome to the JobMaster_IA wiki!
    3. [Retrospective sprint-03](#)
    4. [Retrospective sprint-04](#)
 
+## 3. Planning poker
+
+   1. [Planning poker sprint-02](Planningpoker_Sprint-02)
