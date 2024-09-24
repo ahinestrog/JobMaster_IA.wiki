@@ -1,6 +1,6 @@
 ### 1. ¿Qué trabajo completaste la semana pasada?
 
-La semana pasada, el equipo de trabajo, realizó una sesión de "brainstorming" para hallar posibles ideas de proyectos y de esa forma poder seleccionar el proyecto a realizar. Además, definimos algunos de los requisitos generales que debería tener el proyecto.
+La semana pasada, se realizó la estimación de los requisitos funcionales y no funcionales del proyecto, que fue llevada a cabo en una sesión de Poker planning donde al principio contábamos con las estimaciones que al principio creíamos que cada requisito desarrollado para este segundo sprint, y luego de una pequeña discusión y investigación del equipo llegamos a una estimación final. Dicha actividad que nos ayudó a estimar el esfuerzo y tiempo que aproximadamente cada historia de usuario tendría. 
 
 ### 2. ¿Te enfrentaste a algún problema?
 
