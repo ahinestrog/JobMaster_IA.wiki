@@ -28,7 +28,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 
 
 ## Reflexiones
-Durante la sesión se discutió que algunas historias de usuario no estaban claramente definidas, lo que generó discrepancias en la estimación. Se decidió revisar y detallar más estas historias para el próximo sprint.
+Durante la sesión se discutió que algunas historias de usuario no estaban definidas claramente, sobre todo aquellas que tenían algo que ver con el tema de las plantillas, pues no tenemos claro que tratamiento le vamos a dar a los dichos **Templates/Plantillas** si serán imágenes que muestren el contenido de lo que es la hoja de vida y el usuario pueda descargar o que simplemente estén ahí para dar una guía de como luciría una si el usuario la pide. 
 
 ## Acciones a Tomar
 - Revisar la historia de usuario US01 para aclarar el flujo de validación.
