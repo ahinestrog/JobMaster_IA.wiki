@@ -22,8 +22,8 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 | FR06 - Desde un prompt que te arroje una hoja de vida     | 2                           | 2                         | Revisión de funcionalidad adicional.        |
 | FR08 - Botón de reporte           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
 | FR13 - Iniciar sesión             | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| FR08 - Interfaz intuitiva y estética           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
-| FR08 - Imágenes generadas de buena calidad           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| NF03 - Interfaz intuitiva y estética           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
+| NF02 - Imágenes generadas de buena calidad           | 2                           | 2                         | Revisión de funcionalidad adicional.        |
 
 
 
