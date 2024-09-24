@@ -32,5 +32,4 @@ Durante la sesión se discutió que algunas historias de usuario no estaban defi
 
 ## Acciones a Tomar
 - Revisar la historia de usuario FR02 para aclarar el manejo que se le dará a esos templates.
-- Definir mejor los criterios de aceptación para la historia de usuario US02.
-- Consultar con el equipo técnico la viabilidad de la integración con APIs externas para la historia US02.
+- Aclarar mejor los criterios de aceptación para la historia FR06, pues hasta el momento desconocemos como hacer que a través de la api esta te entregue un archivo descargable. 
