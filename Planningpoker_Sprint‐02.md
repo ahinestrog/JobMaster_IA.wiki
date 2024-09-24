@@ -1,15 +1,15 @@
-# Poker Planning - Sprint X
+# Poker Planning - Sprint 02
 
 ## Objetivo
-El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las historias de usuario para el sprint X. Esta técnica nos permitió alinear al equipo en la complejidad y el tiempo requerido para completar cada tarea, asegurando una mejor planificación del sprint.
+El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las historias de usuario para el sprint 02. De esta forma en el equipo nos ayudo a estimar de mejor forma el esfuerzo y el tiempo para completar la cada tarea, y para la asignación de las mismas. 
 
 ## Detalles de la Sesión
-- **Fecha**: [Fecha de la sesión]
-- **Participantes**: 
-  - [Nombre 1]
-  - [Nombre 2]
-  - [A]
-- **Herramienta utilizada**: PlanningPoker.com / Cartas físicas / Miro
+- **Fecha**: 31-08-2024
+- **Equipo:**
+  - Alejandro Hinestroza
+  - Nicolás Ruíz
+  - Jose Castañeda
+- **Herramienta utilizada**: [Backlog del proyecto](https://github.com/users/ahinestrog/projects/7/views/1)
 
 ## Resumen de Estimaciones
 
@@ -27,7 +27,3 @@ Durante la sesión se discutió que algunas historias de usuario no estaban clar
 - Revisar la historia de usuario US01 para aclarar el flujo de validación.
 - Definir mejor los criterios de aceptación para la historia de usuario US02.
 - Consultar con el equipo técnico la viabilidad de la integración con APIs externas para la historia US02.
-
-## Enlaces Relacionados
-- [Backlog del Proyecto](ruta_a_la_pagina_backlog)
-- [Definición de Historias de Usuario](ruta_a_la_pagina_historias)
