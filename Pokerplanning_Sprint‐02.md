@@ -21,7 +21,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 | FR05 - Dar datos para hoja de vida| 8                           | 4                         | Prompt desde el home más sencillo con los formularios de Django|
 | FR06 - Desde un prompt que te arroje una hoja de vida     | 5                           | 9                         | Duda sobre como generar documentos descargables en .docs que el usuario pueda editar        |
 | FR08 - Botón de reporte           | 2                           | 1                         | Implementación muy sencilla desde django directamente en el home, y con pequeño input para indicar el error        |
-| FR13 - Iniciar sesión             | 7                           | 3                         | Django nos provee sus propias funciones para el login, signup y logout, y que el mismo se encarga de guardar y hacer las autenticaciones de usuarios desde SQLite.        |
+| FR13 - Iniciar sesión             | 7                           | 3                         | Django nos provee sus propias funciones para el login, signup y logout, y el mismo se encarga de guardar y hacer las autenticaciones de usuarios desde SQLite.        |
 | NF03 - Interfaz intuitiva y estética           | 5                           | 3                         | Con la integración que nos provee Django con otros frameworks como Bootstrap y lenguajes como CSS, hacer interfaces visuales es más simple        |
 | NF02 - Imágenes generadas de buena calidad           | 8                           | 5                         | La integración de las librerías de openai con una api key permite hacer generación de imágenes con Dall-e de forma sencilla, aunque el proceso es lento        |
 
