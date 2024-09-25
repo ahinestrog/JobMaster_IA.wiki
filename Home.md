@@ -5,7 +5,6 @@ Welcome to the JobMaster_IA wiki!
 1. [Deliverable 1](https://drive.google.com/file/d/1-CJRdebdEyysn6p8P7Q720JZraJ0XvhL/view?usp=sharing)
 2. [Deliverable 2](#)
 3. [Deliverable 3](#)
-4. [Deliverable 4](#)
  
 # Reports
  
@@ -32,7 +31,6 @@ Welcome to the JobMaster_IA wiki!
    1. [Retrospective sprint-01](Retrospective_1)
    2. [Retrospective sprint-02](#)
    3. [Retrospective sprint-03](#)
-   4. [Retrospective sprint-04](#)
 
 ## 3. Poker planning
 
