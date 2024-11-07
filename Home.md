@@ -31,3 +31,4 @@ Welcome to the JobMaster_IA wiki!
 ## 3. Poker planning
 
    1. [Poker planning sprint-02](Pokerplanning_Sprint‐02)
+   2. [Poker planning sprint-03](Pokerplanning_Sprint‐03)
