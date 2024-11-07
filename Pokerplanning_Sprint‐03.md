@@ -4,7 +4,7 @@
 El objetivo de la sesión de Poker Planning fue estimar el esfuerzo de las historias de usuario para el sprint 03. De esta forma en el equipo nos ayudo a estimar de mejor forma el esfuerzo y el tiempo para completar cada tarea, y para la asignación de las mismas. 
 
 ## Detalles de la Sesión
-- **Fecha**: 31-08-2024
+- **Fecha**: 05-10-2024
 - **Equipo:**
   - Alejandro Hinestroza
   - Nicolás Ruíz
