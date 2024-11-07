@@ -3,7 +3,7 @@ Welcome to the JobMaster_IA wiki!
 # Deliverables
 
 1. [Deliverable 1](https://drive.google.com/file/d/1-CJRdebdEyysn6p8P7Q720JZraJ0XvhL/view?usp=sharing)
-2. [Deliverable 2](#)
+2. [Deliverable 2](https://docs.google.com/document/d/1Dpg8iDOM78sg3mTJnDJzKIGcdvbhrb13/edit?usp=sharing&ouid=112526599190150110199&rtpof=true&sd=true)
 3. [Deliverable 3](#)
  
 # Reports
