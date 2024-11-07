@@ -10,4 +10,4 @@ Sí, pues a la hora de trabajar con Bootstrap nos enfrentamos a varios problemas
 
 ### 3. ¿Qué has planeado para esta semana?
 
-Se planearon varias cosas, primero poner más vacantes en la página 
+Se planearon varias cosas, primero poner más vacantes en la página y que cada una tenga una vista donde se describa con detalle lo que se busca en cada bacante y añadir la opción de generar una hoja de vida y que esta pueda ser descargada en un .docx.
