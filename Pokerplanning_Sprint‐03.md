@@ -22,6 +22,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 | FR09 - Exportar hoja de vida en (.docx)     | 5                           | 5                         | Una vez se tenga el archivo .md es sencillo convertirlo a .docx, a través de alguna librería o herramienta        |
 | NF05 - Sistema estable           | 6                           | 3                         | Desplegar la app con herramientas como GCP (Google Cloud Platform) es muy seguro y muy estable, así que si desplegamos la app se utilizaría esa herramienta
 | NF06 - Cambiar fuente de letra de CV | 5                           | 2                         | Una vez se convierta el .md a .docs a través de una librería podemos darle al usuario la opción de que pueda descargar el archivo y que lo manipule a su antojo|
+|  Samuel + Mari == Love                                |         Mari va a llevar cacho                              |  Que pesar mari
 
 
 
